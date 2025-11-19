@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Metal Studio — Premium Men’s Accessories</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">  <style>
+    :root {
+      --black: #000;
+      --dark: #0d0d0d;
+      --card: #111;
+      --silver: #d1d1d1;
+      --muted: #8c8c8c;
+      --white: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Inter, sans-serif;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--silver);
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      width: 100%;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255,255,255,0.02);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      font-family: Montserrat;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: var(--silver);
+      font-size: 15px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-family: Montserrat;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: var(--card);
+      padding: 12px 26px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.07);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: var(--silver);
+      color: var(--black);
+    }
+
+    /* PRODUCTS */
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      font-family: Montserrat;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .product-card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+
+    .product-img {
+      width: 100%;
+      height: 200px;
+      background: #222;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product-card h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+      font-family: Montserrat;
+    }
+
+    .price {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      margin-top: 40px;
+    }
+  </style></head><body>
+  <header>
+    <div class="logo">BLACK METAL STUDIO</div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order on WhatsApp</a>
+    </nav>
+  </header>  <section class="hero">
+    <h1>Premium • Dark • Minimal</h1>
+    <p>Black Metal Studio brings you high-quality men's rings, bracelets, and chains designed for those who prefer bold and minimal style.</p>
+    <a class="btn" href="#products">Shop Now</a>
+  </section>  <h2 class="section-title" id="products">Featured Products</h2>  <section class="products">
+    <div class="product-card">
+      <div class="product-img"></div>
+      <h3>Adjustable Black Ring</h3>
+      <div class="price">₹149</div>
+      <a href="https://wa.me/91XXXXXXXXXX" class="btn">Order Now</a>
+    </div><div class="product-card">
+  <div class="product-img"></div>
+  <h3>Steel Chain 20-inch</h3>
+  <div class="price">₹199</div>
+  <a href="https://wa.me/91XXXXXXXXXX" class="btn">Order Now</a>
+</div>
+
+<div class="product-card">
+  <div class="product-img"></div>
+  <h3>Black Beads Bracelet</h3>
+  <div class="price">₹129</div>
+  <a href="https://wa.me/91XXXXXXXXXX" class="btn">Order Now</a>
+</div>
+
+  </section>  <footer>
+    © 2025 Black Metal Studio • All Rights Reserved
+  </footer></body>
+</html>
